@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>🎂 Birthday Mission - Save the Cake! 🎂</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Start Screen -->
+        <div id="startScreen" class="start-screen">
+            <div class="animated-title">
+                <div class="birthday-badge">🎂 BIRTHDAY SPECIAL 🎂</div>
+                <h1 class="glow-text">✨ Birthday Mission ✨</h1>
+                <div class="name-glow">Mrr...Needo ❤️</div>
+            </div>
+            <div class="funny-messages-carousel">
+                <p class="message-slide">🎮 "Compiling Friendship..." 🎮</p>
+            </div>
+            <button id="startBtn" class="start-btn">🎁 START THE PARTY 🎁</button>
+            <div class="controls-info">
+                <span>⬅️ ➡️ Arrow Keys</span>
+                <span>🕹️ WASD</span>
+                <span>📱 Touch Buttons</span>
+            </div>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="gameScreen" class="game-screen" style="display: none;">
+            <div class="stats-bar">
+                <div class="stat">
+                    <span class="stat-icon">🎯</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-icon">❤️</span>
+                    <span id="lives">3</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-icon">🏆</span>
+                    <span id="target">Goal: 30</span>
+                </div>
+            </div>
+            <div id="funnyMessage" class="funny-message">🛡️ Mission: Protect the Cake! 🛡️</div>
+            <canvas id="gameCanvas" width="800" height="500"></canvas>
+            <div class="mobile-controls">
+                <button class="move-btn" data-dir="left">◀ ◀</button>
+                <button class="move-btn" data-dir="right">▶ ▶</button>
+            </div>
+        </div>
+
+        <!-- Winning Screen - Enhanced -->
+        <div id="winScreen" class="win-screen" style="display: none;">
+            <div class="confetti-bg"></div>
+            <div class="fireworks"></div>
+            <div class="cake-animation">
+                <div class="cake-layer">🎂</div>
+                <div class="candles">🕯️🕯️🕯️</div>
+            </div>
+            
+            <!-- Photo Upload Section -->
+            <div class="photo-section" id="photoSection">
+                <label for="friendPhoto" class="photo-label">
+                    📸 Click to add Friend's Photo 📸
+                </label>
+                <input type="file" id="friendPhoto" accept="image/*" style="display: none;">
+                <div id="photoPreview" class="photo-preview"></div>
+            </div>
+
+            <h1 class="win-title">🎉 HAPPY BIRTHDAY! 🎉</h1>
+            
+            <div class="birthday-message-box">
+                <p class="win-message" id="birthdayMessage">
+                    🎂 <span class="highlight">Mrr...Needo</span> 🎂<br>
+                    May your life always <span class="glow-text-small">LEVEL UP!</span><br>
+                    You're the <span class="rainbow-text">BEST</span> coding companion ever! 💻✨
+                </p>
+            </div>
+
+            <div class="signature">With ❤️ from Your Coding Buddy</div>
+            
+            <div class="button-group">
+                <button id="secretBtn" class="secret-btn">🎁 Open Secret Message 🎁</button>
+                <button id="playAgainBtn" class="play-again-btn">🔄 Play Again</button>
+            </div>
+            
+            <div id="secretMessage" class="secret-message"></div>
+            <div id="customPhotoContainer" class="custom-photo-container"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
